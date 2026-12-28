@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Milk",
+    "description": "Adds a token_stats tool so the model can read session token accounting: total input, output, cache, and reasoning tokens; model-call, turn, and step counts; output tokens per second; average time to first token; and a per-turn breakdown of recent turns. Folded from the committed session log; makes no model calls."
+  }
+}

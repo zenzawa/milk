@@ -1,0 +1,5 @@
+# milk: registers the token_stats tool in every session root.
+- insert:
+    - id: milk
+      name: milk
+      config: {}
