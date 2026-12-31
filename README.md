@@ -40,4 +40,4 @@ correct, and unloading the plugin removes the tool with its registration.
 ## Install
 
 Install this directory as a local bundle (Plugins → Add plugin), or with the
-Harness plugin manager. Tested against DeepSeek Harness 0.3.0-rc.2.
+Harness plugin manager. Tested against DeepSeek Harness 0.3.0-rc.2 and 0.4.1-alpha.1.
